@@ -1,6 +1,5 @@
 #  About Me:
-Building full-stack web apps with FastAPI & Django | Designing scalable REST APIs for real-world use cases<br>Open-source Python projects, API development, or full-stack apps with fellow SDEs that solve real-world problems<br>Landing my first SDE role and contributing to impactful Python full-stack or backend projects<br>System Design, Cloud basics (AWS/GCP), and advanced SQL optimization, Python, FastAPI, Django, REST API design, MySQL, JWT Auth or full-stack web development with Python<br>I'm an ECE student who fell in love with Python full-stack dev — built an award-winning Arduino train braking system and also play music in my free time 
-
+Building full-stack web apps with FastAPI & Django | Designing scalable REST APIs for real-world use cases<br>Open-source Python projects, API development, or full-stack apps with fellow SDEs that solve real-world problems<br>Landing my first SDE role and contributing to impactful Python full-stack or backend projects<br>Currently learning: System Design, Cloud basics (AWS/GCP) and advanced SQL optimization | Strong in Python, FastAPI, Django, REST API design, MySQL and JWT Auth<br>I'm an ECE graduate who fell in love with Python full-stack dev — built an award-winning Arduino train braking system and also play music in my free time
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jayasree-p07) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pjayasree543@gmail.com) 
