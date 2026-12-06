@@ -17,10 +17,7 @@ Building full-stack web apps with FastAPI & Django | Designing scalable REST API
 - **[Library Management System](https://github.com/Jayyy-01/LibraryManagement)**: Django and MySQL app with 15+ REST API endpoints, search and filters
 - **[Spending Analysis](https://github.com/Jayyy-01/spending-analysis)**: exploratory analysis of simulated expense data with NumPy, Pandas, SciPy, Matplotlib and Seaborn
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Jayyy-01&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
----
 [![](https://komarev.com/ghpvc/?username=Jayyy-01&icon=0&color=blue)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
